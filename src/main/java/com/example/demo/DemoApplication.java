@@ -11,6 +11,7 @@ public class DemoApplication {
     public static void main(String[] args) {
 
         System.out.println("diyici");
+        System.out.println("分支");
         SpringApplication.run(DemoApplication.class, args);
              log.info("普通日记");
              log.warn("警告日记");
